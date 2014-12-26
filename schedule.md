@@ -341,8 +341,8 @@
      ooooooooooo
     ooooooooooooo
    ooooooooooooooo
-  ooooooooooooooooo
- ooooooooooooooooooo
+/  ooooooooooooooooo
+/ ooooooooooooooooooo
         ooooo
         ooooo
 
