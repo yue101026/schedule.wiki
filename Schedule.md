@@ -636,6 +636,9 @@ R完成一个章节。
 
 ##最近有点累，今天早回去休息##
 
+##亲，累了就放松一下！ 工作什么的都没有你的身体健康和好心情重要。  nothing matter than happiness！  我愿永远做你停留的港湾. 
+
+#Relax and Be Happy^.^ 
 
 
 
