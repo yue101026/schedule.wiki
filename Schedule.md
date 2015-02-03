@@ -675,3 +675,4 @@ R完成一个章节。
 下午：主产品唱片公司结算内容
      写一下周报的分析，开会做准备。
 晚上：回家之后学习python，第4-5章，选的三门课的第一周内容。
+ what a rich plan！ i can feel your aggressive spirit! i am proud of you！ keep gonging！ 
