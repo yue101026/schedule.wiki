@@ -691,3 +691,25 @@ R完成一个章节。
 
 good job！ keep going and take care of yourself！ 
 
+英语学习
+it looks good on your resume too ,showing that you've had experience with children and that you care about you 
+community.
+showing that ... and that....
+
+it looks good on your resume if you take several online courses and get the verified certificate,showing that you've got the basic knowledge in specific professional field and that you could communicate with others in both oral and written english.
+
+he'll be available to help you with lesson plans or to offer suggestions for activities.
+be available to do somenthing could be used to supplant he could act as or sth
+
+
+if you'd like to do sth... or if you have ... do sth
+
+you'd have to volunteer two hours a week for one semester.注意表达
+
+半小时的课：half-hour lessons 
+two days a week
+sign up for the program
+stop by professor's office this week
+
+
+
