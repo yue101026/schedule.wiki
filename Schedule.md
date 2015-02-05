@@ -720,3 +720,40 @@ stop by professor's office this week
          继续coursera上面的课程，英语计划照旧。
 
 **keep going! **
+
+before we start i'd like to mention a few things that our text doesn't go into.
+
+if you regard swimming in winter as an easy task i'd like to mention a few things that might be more than what
+you think.
+
+it's insteresting to note that ...
+
+it's insteresting to note that when you swim in cold water,instead of feeling chilled,you will feel like
+that you are buring up.
+
+in some form 在某种形势下
+as far back as 
+are often no more than verbal agreements
+仅仅是
+
+
+they granted loans to merchants with the understanding that if a particular shipment of goods was lost at sea,
+the loan didn't have to be repaid.
+
+....vary according to how risky it was to ....
+
+go up considerably 上升
+
+句式  。。。。，for example,....
+
+这里有句话错了。。应该是 so ,you can see how insurance helped and encouraged international trade.
+
+have something available
+
+even the most cautious merchants became willing to risk shipping their good over long distances,not to mention
+in hazardous weather conditions when they had this kind of protection available.
+
+非常相似
+ has been pretty much the same since ...
+
+serve as basis for ...
