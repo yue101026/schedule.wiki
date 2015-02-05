@@ -711,5 +711,11 @@ two days a week
 sign up for the program
 stop by professor's office this week
 
-
+##2015/2/5
+今天的计划：
+生活上：水果，喝10杯水，把嗓子养好。
+工作上：做一个多因素方差分析出来，主要是想好思路是如何的。处理临时的数据需求。
+       学习sql，把《oralce程序设计基础》看完。
+自我提升：python第6章内容。（晚上同事来的话，不能够保证）。
+         继续coursera上面的课程，英语计划照旧。
 
