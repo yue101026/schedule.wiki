@@ -719,3 +719,4 @@ stop by professor's office this week
 自我提升：python第6章内容。（晚上同事来的话，不能够保证）。
          继续coursera上面的课程，英语计划照旧。
 
+**keep going! **
