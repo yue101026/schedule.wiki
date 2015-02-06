@@ -757,3 +757,13 @@ in hazardous weather conditions when they had this kind of protection available.
  has been pretty much the same since ...
 
 serve as basis for ...
+
+
+2015/2/6
+今天的计划
+上午：工作上，完成logistic回归模型的数据梳理工作，完成kpi及流量可视化数据整理。
+中午：coursera课程继续，这个必须要赶紧弄了。
+下午：工作上，继续《oralce程序设计基础》。
+晚上：出去看电影，吃饭，早睡觉。
+
+
