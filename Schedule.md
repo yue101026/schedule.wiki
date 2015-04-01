@@ -1133,3 +1133,10 @@ keep going!
 haven't see your wiki. nununu~
 
 Hello April Fools' Day!
+
+hah
+##20150401
+今天是这个月的最后一天了。不多说，上计划。
+今天主要的计划仍旧是工作相关的。
+
+一天的任务：完成运营那边提出的需求，了解运营树相关的配置和内容。
