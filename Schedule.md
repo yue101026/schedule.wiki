@@ -1364,3 +1364,6 @@ PLAN
 全天全神贯注的交接工作，做一些代码的注释，整理一个交接的计划表出来。
 英文完成一篇文章，精听，背诵，总结句型。
 多喝水，晚上吃水果
+
+dear， i really feel sorry for ignore your care and feel lucky being with you.  
+
