@@ -1367,3 +1367,24 @@ PLAN
 
 dear， i really feel sorry for ignore your care and feel lucky being with you.  
 
+PLAN
+20150518
+今天的工作任务： 完善员工信息录入
+               跑出易观的数据
+               整理粉丝的指标体系
+               跑出爱万宏达的1-3月份数据
+
+固定模式： 老托第一篇文章句型，背诵，复述
+          https://github.com/yue101026/knowledge-keypoint/wiki/english-study/_edit
+          锻炼身体1小时
+          喝水10纸杯，吃水果
+          坚持11点之前入睡，早上7点起床
+
+**老公，我会加油的，我们两个一起！
+
+
+
+         
+
+
+               
