@@ -1367,6 +1367,14 @@ PLAN
 
 dear， i really feel sorry for ignore your care and feel lucky being with you.  
 
-PLAN
-20150518
-今天的工作任务： 
+计划又一不小心没有了，真是的。
+20150520
+英语：the everglades
+工作：今天完成财务报表和广告的交接，完成易观数据的需求，push数据的需求。
+     数据备份相关。交接数据部周报。完成员工登陆统计（一直都没时间弄）
+晚上：看书，数据挖掘第一章。看视频，计算广告学 1-2。
+运动2小时，吃水果多个，喝水10杯。
+     
+
+
+
