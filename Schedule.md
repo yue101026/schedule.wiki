@@ -1374,6 +1374,13 @@ dear， i really feel sorry for ignore your care and feel lucky being with you.
      数据备份相关。交接数据部周报。完成员工登陆统计（一直都没时间弄）
 晚上：看书，数据挖掘第一章。看视频，计算广告学 1-2。
 运动2小时，吃水果多个，喝水10杯。
+
+20150521
+英语：space suit
+工作：继续交接
+晚上：运动2小时，睡觉。收拾屋子，洗衣服。
+
+
      
 
 
