@@ -1388,9 +1388,8 @@ dear， i really feel sorry for ignore your care and feel lucky being with you.
 午休：一根香蕉。看一期计算广告学，记笔记。英语学习。
 
 
-
-
-
+**你是个非常好的女孩，如果我们最后没有走在一起，是我没有福气**  
+---亲爱的
 
     
 
